@@ -136,6 +136,22 @@ button {
   font-size: 11px;
 }
 
+.edit-name {
+  width: 28px;
+  height: 28px;
+  flex: 0 0 auto;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.edit-name:hover {
+  background: var(--green-light);
+  color: var(--green);
+}
+
 .main {
   width: 100%;
   max-width: 1180px;
@@ -171,6 +187,12 @@ h1 {
   font-size: clamp(28px, 3vw, 40px);
   line-height: 1.1;
   letter-spacing: -0.03em;
+}
+
+.greeting-row {
+  display: flex;
+  align-items: center;
+  gap: 7px;
 }
 
 .add-habit-button {
