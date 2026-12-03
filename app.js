@@ -174,6 +174,7 @@ function render() {
                 <button class="${activeFilter === filter ? "active" : ""}" type="button" data-filter="${filter}">
                   ${filter[0].toUpperCase() + filter.slice(1)}
                 </button>`).join("")}
+
             </div>
           </div>
           <div class="habit-list">

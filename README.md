@@ -1,57 +1,50 @@
-# Habit Tracker
+# HabitFlow
 
-A simple and interactive Habit Tracker web application that helps users build positive habits, track daily progress, and stay consistent with their goals.
+HabitFlow is a habit tracker built with React, Express, and MySQL. Habits, completion history, and your display name are stored in the MySQL database.
 
-## 🚀 Features
+## Requirements
 
-- Add new habits
-- Mark habits as completed
-- Track daily progress
-- Clean and responsive user interface
-- Easy-to-use design
-- Data persistence in browser storage
+- Node.js 18 or newer
+- MySQL 8 or newer
 
-## 🛠️ Technologies Used
+## Setup
 
-- HTML5
-- CSS3
-- JavaScript (ES6)
+1. Install the project dependencies:
 
-## 📂 Project Structure
+   ```bash
+   npm install
+   ```
 
-```
-Habit-Tracker/
-│
-├── index.html
-├── style.css
-├── app.js
-└── README.md
-```
+2. Create and seed the database by running `schema.sql` in MySQL:
 
-## 📸 Preview
+   ```bash
+   mysql -u root -p < schema.sql
+   ```
 
-Track your daily habits efficiently with a clean and user-friendly interface.
+3. Copy `.env.example` to `.env` and set your MySQL connection details.
 
-## 🔧 Installation
+4. Start the development app:
 
-1. Clone the repository
+   ```bash
+   npm run dev
+   ```
+
+   Open the Vite URL shown in the terminal (usually `http://localhost:5173`).
+
+## Production
 
 ```bash
-git clone https://github.com/DrishtiBansal474/Habit-Tracker.git
+npm run build
+npm start
 ```
 
-2. Navigate to the project folder
+The Express server serves the built React app and its `/api` endpoints. Configure the database with environment variables listed in `.env.example` before starting it.
 
-```bash
-cd Habit-Tracker
-```
+## Project structure
 
-3. Open `index.html` in your browser.
-
-## 💡 Usage
-
-- Add a habit you want to track.
-- Mark it as completed when finished.
-- Monitor your consistency and build better routines.
-
-## 🎯 Future 
+- `src/App.jsx` - React interface and habit tracker interactions
+- `src/main.jsx` - React entry point
+- `style.css` - Responsive application styles
+- `server.js` - Express API and MySQL persistence
+- `schema.sql` - MySQL tables and starter habits
+- `.env.example` - Database and server configuration template
